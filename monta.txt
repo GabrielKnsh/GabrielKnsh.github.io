@@ -1,0 +1,2 @@
+/Users/runner/work/_temp/real/Lab 404.app: replacing existing signature
+launcher de Mac montado: x86_64 arm64, 2928 KB

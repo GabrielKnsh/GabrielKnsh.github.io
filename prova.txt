@@ -1,0 +1,96 @@
+/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/s/prova/t/v1/Lab 404.app: replacing existing signature
+launcher de Mac montado: x86_64 arm64, 2928 KB
+
+/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/s/prova/t/v2/Lab 404.app: replacing existing signature
+launcher de Mac montado: x86_64 arm64, 2928 KB
+
+ok    instala do zero
+ok    jogo inteiro e igual
+ok    jogo pode ser aberto e a assinatura vale
+ok    sobrou nada no cache
+ok    segunda conferida não baixa nada
+ok    conserta arquivo estragado e permissão perdida
+ok    o próprio launcher virou o novo
+ok    assinatura do launcher trocado vale
+ok    reabriu e terminou a atualização
+ok    tirou o que saiu da versão
+ok    não ficou reabrindo
+ok    recusa versão mais velha
+ok    recusa lista mexida depois de assinada
+ok    recusa assinada por outra chave
+ok    recusa lista da versão de Windows
+ok    recusa caminho tela/../../fora.txt
+ok    recusa caminho /tmp/fora.txt
+ok    recusa caminho outra/x.txt
+ok    recusa caminho jogos/./x
+ok    recusa caminho tela\x
+ok    recusa arquivo trocado do mesmo tamanho
+ok    recusa arquivo maior que o da lista
+ok    recusa redirecionamento
+ok    recusa fonte sem https
+ok    recusa sem internet
+ok    recusa launcher com assinatura quebrada
+ok    e o launcher continua inteiro
+ok    abrir duas vezes não duplica
+2026-12-30 00:37:16 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:37:18 PROVA ok atualizou e liberou o JOGAR
+2026-12-30 00:37:18 PROVA ok começa fora
+2026-12-30 00:37:18 PROVA ok cursor já no email
+2026-12-30 00:37:19 CONTA entrou
+2026-12-30 00:37:19 PROVA ok criou e pediu o nome
+2026-12-30 00:37:19 PROVA ok senha saiu da caixa
+2026-12-30 00:37:19 PROVA ok entrou com o nome
+2026-12-30 00:37:19 PROVA ok pedido enviado
+2026-12-30 00:37:19 PROVA ok amigo aceitou e apareceu
+2026-12-30 00:37:19 PROVA ok conversa abriu com o que ele mandou
+2026-12-30 00:37:19 PROVA ok minha mensagem foi
+2026-12-30 00:37:21 PROVA ok resposta chegou sozinha
+2026-12-30 00:37:22 abre jangada/Corewake.app
+2026-12-30 00:37:22 PROVA ok mostra JOGANDO
+2026-12-30 00:37:22 PROVA ok diz o nome do jogo pros amigos
+2026-12-30 00:37:26 o jogo fechou
+2026-12-30 00:37:26 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:37:27 PROVA ok voltou sozinho quando o jogo fechou
+2026-12-30 00:37:27 PROVA ok vídeos do canal chegaram
+2026-12-30 00:37:27 PROVA abriria https://www.youtube.com/watch?v=kPRv7iDPeJQ
+2026-12-30 00:37:27 PROVA ok aba de vídeos aberta
+2026-12-30 00:37:27 PROVA abriria https://www.youtube.com/shorts/vQ9DHU-5M-o
+2026-12-30 00:37:27 PROVA ok lista estranha não entra
+2026-12-30 00:37:27 PROVA ok o programa recusa código de vídeo estranho
+2026-12-30 00:37:27 PROVA ok a tela não fala com a internet por conta própria
+2026-12-30 00:37:27 PROVA ok o programa recusa outro caminho
+2026-12-30 00:37:27 PROVA FIM 20 ok, 0 falhas
+
+ok    tela: atualizou e liberou o JOGAR
+ok    tela: começa fora
+ok    tela: cursor já no email
+ok    tela: criou e pediu o nome
+ok    tela: senha saiu da caixa
+ok    tela: entrou com o nome
+ok    tela: pedido enviado
+ok    tela: amigo aceitou e apareceu
+ok    tela: conversa abriu com o que ele mandou
+ok    tela: minha mensagem foi
+ok    tela: resposta chegou sozinha
+ok    tela: mostra JOGANDO
+ok    tela: diz o nome do jogo pros amigos
+ok    tela: voltou sozinho quando o jogo fechou
+ok    tela: vídeos do canal chegaram
+ok    tela: aba de vídeos aberta
+ok    tela: lista estranha não entra
+ok    tela: o programa recusa código de vídeo estranho
+ok    tela: a tela não fala com a internet por conta própria
+ok    tela: o programa recusa outro caminho
+ok    roteiro da tela chegou ao fim
+ok    o jogo recebeu a conta
+ok    senha e email fora do registro
+ok    passe só pra este usuário, sem senha
+ok    mesma chave que o Windows calcula
+ok    continua na conta ao reabrir, e sai
+ok    sair apaga o passe
+ok    tela quebrada não deixa ninguém na mão
+ok    se muda pra Aplicativos
+ok    sem marca de baixado
+ok    o instalado abriu
+Gatekeeper com o app baixado: /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/s/prova/t/Downloads/Lab 404.app: rejected
+PROVA MAC 59 ok, 0 falhas
