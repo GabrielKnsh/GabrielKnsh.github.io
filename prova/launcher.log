@@ -1,0 +1,109 @@
+2026-12-30 00:38:53 versão 1: 21 do launcher, 4 do jogo
+2026-12-30 00:38:53 trocou tela/canal.txt
+2026-12-30 00:38:53 trocou tela/capa.jpg
+2026-12-30 00:38:53 trocou tela/conta.js
+2026-12-30 00:38:53 trocou tela/conta.txt
+2026-12-30 00:38:53 trocou tela/estilo.css
+2026-12-30 00:38:53 trocou tela/fuga.jpg
+2026-12-30 00:38:53 trocou tela/index.html
+2026-12-30 00:38:53 trocou tela/jogos.json
+2026-12-30 00:38:53 trocou tela/lab.png
+2026-12-30 00:38:53 trocou tela/lab_nome.png
+2026-12-30 00:38:53 trocou tela/logo.png
+2026-12-30 00:38:53 trocou tela/mar.jpg
+2026-12-30 00:38:53 trocou tela/marca.png
+2026-12-30 00:38:53 trocou tela/menu.jpg
+2026-12-30 00:38:53 trocou tela/mini_fuga.jpg
+2026-12-30 00:38:53 trocou tela/mini_ilha.jpg
+2026-12-30 00:38:53 trocou tela/mini_mar.jpg
+2026-12-30 00:38:53 trocou tela/mini_multi.jpg
+2026-12-30 00:38:53 trocou tela/tela.js
+2026-12-30 00:38:53 trocou tela/velha.png
+2026-12-30 00:38:53 trocou tela/videos.js
+2026-12-30 00:38:53 trocou jogos/jangada/Corewake.app/Contents/Info.plist
+2026-12-30 00:38:53 trocou jogos/jangada/Corewake.app/Contents/MacOS/Corewake
+2026-12-30 00:38:53 trocou jogos/jangada/Corewake.app/Contents/_CodeSignature/CodeResources
+2026-12-30 00:38:53 trocou jogos/jangada/leva.txt
+2026-12-30 00:38:54 versão 1: 0 do launcher, 0 do jogo
+2026-12-30 00:38:54 versão 1: 0 do launcher, 2 do jogo
+2026-12-30 00:38:54 trocou jogos/jangada/Corewake.app/Contents/MacOS/Corewake
+2026-12-30 00:38:54 trocou jogos/jangada/leva.txt
+2026-12-30 00:38:55 versão 2: 3 do launcher, 1 do jogo
+2026-12-30 00:38:55 trocou tela/index.html
+2026-12-30 00:38:55 trocou o launcher
+2026-12-30 00:38:55 reabrindo na versão nova
+2026-12-30 00:38:55 versão 2: 0 do launcher, 1 do jogo
+2026-12-30 00:38:55 trocou jogos/jangada/leva.txt
+2026-12-30 00:38:55 tirou tela/velha.png
+2026-12-30 00:38:58 FALHOU a fonte está com versão mais velha que a instalada
+2026-12-30 00:38:58 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:38:58 FALHOU assinatura não confere
+2026-12-30 00:38:58 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:38:59 FALHOU assinatura não confere
+2026-12-30 00:38:59 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:00 FALHOU lista de versão desconhecida
+2026-12-30 00:39:00 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:00 FALHOU caminho recusado: tela/../../fora.txt
+2026-12-30 00:39:01 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:01 FALHOU caminho recusado: /tmp/fora.txt
+2026-12-30 00:39:02 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:03 FALHOU caminho recusado: outra/x.txt
+2026-12-30 00:39:03 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:04 FALHOU caminho recusado: jogos/./x
+2026-12-30 00:39:04 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:04 FALHOU caminho recusado: tela\x
+2026-12-30 00:39:05 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:05 versão 9: 0 do launcher, 1 do jogo
+2026-12-30 00:39:05 tentando de novo jogos/jangada/leva.txt: arquivo chegou estragado: jogos/jangada/leva.txt
+2026-12-30 00:39:06 tentando de novo jogos/jangada/leva.txt: arquivo chegou estragado: jogos/jangada/leva.txt
+2026-12-30 00:39:09 FALHOU arquivo chegou estragado: jogos/jangada/leva.txt
+2026-12-30 00:39:09 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:10 versão 9: 0 do launcher, 1 do jogo
+2026-12-30 00:39:10 tentando de novo jogos/jangada/leva.txt: arquivo maior que o esperado: jogos/jangada/leva.txt
+2026-12-30 00:39:11 tentando de novo jogos/jangada/leva.txt: arquivo maior que o esperado: jogos/jangada/leva.txt
+2026-12-30 00:39:13 FALHOU arquivo maior que o esperado: jogos/jangada/leva.txt
+2026-12-30 00:39:13 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:13 FALHOU a lista respondeu 302
+2026-12-30 00:39:14 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:14 FALHOU a fonte precisa ser https
+2026-12-30 00:39:14 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:15 FALHOU Não foi possível encontrar um servidor com o nome de host especificado.
+2026-12-30 00:39:15 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:16 versão 9: 1 do launcher, 0 do jogo
+2026-12-30 00:39:16 FALHOU o launcher novo não passou na conferência da Apple
+2026-12-30 00:39:16 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:17 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:19 PROVA ok atualizou e liberou o JOGAR
+2026-12-30 00:39:19 PROVA ok começa fora
+2026-12-30 00:39:19 PROVA ok cursor já no email
+2026-12-30 00:39:19 CONTA entrou
+2026-12-30 00:39:19 PROVA ok criou e pediu o nome
+2026-12-30 00:39:19 PROVA ok senha saiu da caixa
+2026-12-30 00:39:19 PROVA ok entrou com o nome
+2026-12-30 00:39:20 PROVA ok pedido enviado
+2026-12-30 00:39:20 PROVA ok amigo aceitou e apareceu
+2026-12-30 00:39:20 PROVA ok conversa abriu com o que ele mandou
+2026-12-30 00:39:20 PROVA ok minha mensagem foi
+2026-12-30 00:39:22 PROVA ok resposta chegou sozinha
+2026-12-30 00:39:22 abre jangada/Corewake.app
+2026-12-30 00:39:22 PROVA ok mostra JOGANDO
+2026-12-30 00:39:22 PROVA ok diz o nome do jogo pros amigos
+2026-12-30 00:39:27 o jogo fechou
+2026-12-30 00:39:27 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:28 PROVA ok voltou sozinho quando o jogo fechou
+2026-12-30 00:39:28 PROVA ok vídeos do canal chegaram
+2026-12-30 00:39:28 PROVA abriria https://www.youtube.com/watch?v=kPRv7iDPeJQ
+2026-12-30 00:39:28 PROVA ok aba de vídeos aberta
+2026-12-30 00:39:28 PROVA abriria https://www.youtube.com/shorts/vQ9DHU-5M-o
+2026-12-30 00:39:28 PROVA ok lista estranha não entra
+2026-12-30 00:39:28 PROVA ok o programa recusa código de vídeo estranho
+2026-12-30 00:39:28 PROVA ok a tela não fala com a internet por conta própria
+2026-12-30 00:39:28 PROVA ok o programa recusa outro caminho
+2026-12-30 00:39:28 PROVA FIM 20 ok, 0 falhas
+2026-12-30 00:39:30 versão 2: 0 do launcher, 0 do jogo
+2026-12-30 00:39:30 CONTA saiu
+2026-12-30 00:39:31 PROVA FIM ok continuou na conta depois de fechar; ok saiu
+2026-12-30 00:39:32 versão 3: 1 do launcher, 0 do jogo
+2026-12-30 00:39:32 trocou tela/tela.js
+2026-12-30 00:39:43 TELA nova com erro: voltei pra que veio no app
+2026-12-30 00:39:43 PROVA FIM ok abriu 30
