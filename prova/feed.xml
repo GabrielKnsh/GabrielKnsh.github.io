@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns="http://www.w3.org/2005/Atom">
+<entry><yt:videoId>provaprova1</yt:videoId><title>Vídeo de prova um #shorts</title><link rel="alternate" href="https://www.youtube.com/shorts/provaprova1"/><published>2026-12-29T12:00:00+00:00</published></entry>
+<entry><yt:videoId>provaprova2</yt:videoId><title>Vídeo de prova dois</title><link rel="alternate" href="https://www.youtube.com/watch?v=provaprova2"/><published>2026-12-28T12:00:00+00:00</published></entry>
+<entry><yt:videoId>provaprova3</yt:videoId><title>Vídeo de prova três</title><link rel="alternate" href="https://www.youtube.com/watch?v=provaprova3"/><published>2026-12-20T12:00:00+00:00</published></entry>
+<entry><yt:videoId>provaprova4</yt:videoId><title>Vídeo de prova quatro #shorts</title><link rel="alternate" href="https://www.youtube.com/shorts/provaprova4"/><published>2026-12-10T12:00:00+00:00</published></entry>
+</feed>

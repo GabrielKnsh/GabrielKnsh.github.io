@@ -1,0 +1,119 @@
+[
+ {
+  "nome": "Corewake",
+  "icone": "marca.png",
+  "logo": "logo.png",
+  "arte": "capa.jpg",
+  "texto": "Foge da masmorra dos robôs numa jangada e recomeça do zero numa ilha. Colhe, constrói, ensina teus robôs e chama os amigos.",
+  "data": "29 de dezembro",
+  "abrir": "jangada/Corewake.app",
+  "noticias": [
+   {
+    "t": "Roda em PC mais fraco",
+    "x": "Em Opções, Gráficos tem Leve, Média e Alta, e dá pra mexer na grama, nas sombras e na imagem uma por uma. O jogo escolhe sozinho na primeira vez."
+   },
+   {
+    "t": "Vários mundos",
+    "x": "Uma lista de mundos no menu, cada um com nome, foto e seed. Dá pra criar, copiar, mudar o nome, apagar e trocar sem fechar o jogo. O que tu já tinha está lá."
+   },
+   {
+    "t": "Lab 404: uma conta só",
+    "x": "Este é o launcher de todos os meus jogos. A mesma conta, os mesmos amigos e o mesmo chat valem em todos eles. O Corewake é o primeiro."
+   },
+   {
+    "t": "Teu mundo fica salvo",
+    "x": "Grava sozinho a cada minuto e quando tu sai. No menu, Continuar abre o último."
+   },
+   {
+    "t": "Luta de verdade",
+    "x": "Esquiva, espada e golpes com aviso: o chão fica vermelho antes do bicho bater. Desviar na hora certa deixa o próximo golpe mais forte."
+   },
+   {
+    "t": "O Rondante virou chefe",
+    "x": "Muito mais vida, golpes novos e uma segunda fase. Vai preparado."
+   },
+   {
+    "t": "Posto Ferrugem",
+    "x": "Uma vila que os robôs tomaram, do outro lado da ponte. Entra quieto, ou derruba todo mundo e fica com o que é deles."
+   },
+   {
+    "t": "Fome, fôlego e desgaste",
+    "x": "Comer importa, correr cansa e ferramenta quebra. Dá pra consertar na bancada."
+   },
+   {
+    "t": "Vaca, cavalo e galinha",
+    "x": "Andam soltos pela ilha. A caça dá carne pra assar na fogueira."
+   },
+   {
+    "t": "Cama",
+    "x": "De noite dá pra dormir até de manhã, e é nela que tu volta se cair."
+   },
+   {
+    "t": "Parceiro que trabalha",
+    "x": "Ele ataca bicho, ajuda na árvore e na pedra, e fica mais forte quanto mais vocês fazem juntos."
+   },
+   {
+    "t": "Telas novas",
+    "x": "Mochila no centro, tecnologia com um clique só e a barra de vida mais viva."
+   },
+   {
+    "t": "Som em tudo",
+    "x": "O personagem respira, se cansa e sente o golpe. E agora dá pra ouvir o que está te rondando."
+   }
+  ],
+  "teclas": [
+   {
+    "t": "W A S D",
+    "f": "anda"
+   },
+   {
+    "t": "Shift",
+    "f": "corre"
+   },
+   {
+    "t": "Espaço",
+    "f": "pula"
+   },
+   {
+    "t": "C",
+    "f": "agacha e não faz barulho"
+   },
+   {
+    "t": "Ctrl",
+    "f": "esquiva"
+   },
+   {
+    "t": "E",
+    "f": "usa, pega, segura pra montar"
+   },
+   {
+    "t": "Botão esquerdo",
+    "f": "bate ou dá soco"
+   },
+   {
+    "t": "Botão direito",
+    "f": "joga uma porca pra distrair (na fuga)"
+   },
+   {
+    "t": "Tab",
+    "f": "mochila e fabricação"
+   },
+   {
+    "t": "B",
+    "f": "construir"
+   },
+   {
+    "t": "F",
+    "f": "come"
+   },
+   {
+    "t": "V",
+    "f": "primeira pessoa"
+   },
+   {
+    "t": "− e +",
+    "f": "volume"
+   }
+  ]
+ }
+]

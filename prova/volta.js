@@ -1,0 +1,2 @@
+const dorme = ms => new Promise(r => setTimeout(r, ms)); for (let i = 0; i < 100 && !(conta.nome === 'Bruna_2' && conta.amigos.length); i++) await dorme(100); const a = conta.modo === 'dentro' && conta.nome === 'Bruna_2' && conta.amigos.length === 1
+await conta.faz('conta sair', campo, limpa); for (let i = 0; i < 50 && conta.modo !== 'fora'; i++) await dorme(100); const b = conta.modo === 'fora'; conta.poeJanela('criar'); await dorme(500); return (a ? 'ok ' : 'FALHA ')+'continuou na conta depois de fechar; '+(b ? 'ok ' : 'FALHA ')+'saiu'

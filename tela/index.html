@@ -1,0 +1,45 @@
+<!doctype html>
+<!-- A tela do Lab 404 no Mac: a mesma da versão de Windows (launcher/tela/layout.xaml). Os jogos, notícias e teclas NÃO ficam aqui: saem do layout.xaml na hora de publicar (jogos.json).
+     data-faz = o que o botão faz. Nada de texto de gente entra como HTML: sempre textContent. -->
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Lab 404</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="estilo.css"></head><body>
+<svg hidden><defs>
+<symbol id="i-gira" viewBox="0 0 20 20"><path d="M16 10a6 6 0 1 1-1.8-4.3M16 3v3.4h-3.4"/></symbol><symbol id="i-x" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></symbol><symbol id="i-sim" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></symbol>
+<symbol id="i-mais" viewBox="0 0 20 20"><circle cx="8" cy="7" r="3"/><path d="M2.5 16.5c.4-3 2.600-4.700 5.500-4.700s5.100 1.700 5.500 4.700M15.500 5.500v5M13 8h5"/></symbol><symbol id="i-eu" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.200"/><path d="M4 17c.4-3.300 2.800-5 6-5s5.600 1.700 6 5"/></symbol>
+<symbol id="i-volta" viewBox="0 0 20 20"><path d="M16 10H4.500M9 5l-5 5 5 5"/></symbol><symbol id="i-lixo" viewBox="0 0 20 20"><path d="M4 6h12M8 6V4h4v2M5.500 6l.7 10h7.600l.7-10"/></symbol><symbol id="i-manda" viewBox="0 0 20 20"><path d="M3.500 4l13 6-13 6 2.200-6zM5.700 10h5"/></symbol>
+</defs></svg>
+<div id="tudo">
+  <div id="fundo"></div><div class="veu lado"></div><div class="veu baixo"></div><div class="veu cima"></div><div id="arrasta"></div>
+  <nav id="lateral"><img class="lab" src="lab.png" alt=""><img class="labnome" src="lab_nome.png" alt="Lab 404"><hr><div id="jogos"></div></nav>
+  <div id="abas" role="tablist"><button role="tab" data-aba="inicio">Início</button><button role="tab" data-aba="noticias">Notícias</button><button role="tab" data-aba="videos">Vídeos</button><button role="tab" data-aba="controles">Controles</button></div>
+  <main>
+    <section id="p-inicio"><img id="logo" alt=""><h1 id="semlogo"></h1><p id="texto-jogo"></p>
+      <button id="ultimo" hidden><i></i><span><small></small><b></b></span></button>
+      <div id="direita">
+        <div class="painel" id="curtas"><header><h2>Notícias</h2><button class="texto" data-aba="noticias">Ver todas</button></header><div class="rola" id="lista-curta"></div></div>
+        <div class="painel" id="amigos"><header><h2>Amigos</h2><span id="acoes"><button class="icone" data-faz="janela abre amigo" title="Adicionar amigo" aria-label="Adicionar amigo"><svg><use href="#i-mais"/></svg></button><button class="icone" data-faz="janela abre conta" title="Minha conta" aria-label="Minha conta"><svg><use href="#i-eu"/></svg></button></span></header>
+          <p class="fraco" id="a-desligada">Amigos e chat chegam com a conta. Ainda não dá pra criar.</p>
+          <div id="a-fora"><p class="fraco">Uma conta só pra todos os jogos. Entra pra ver quem está jogando e conversar.</p><div class="dois"><button class="cheio" data-faz="janela abre criar">Criar conta</button><button class="linha" data-faz="janela abre entrar">Entrar</button></div></div>
+          <div id="a-dentro"><p class="fraco" id="a-vazio">Ninguém aqui ainda. Adiciona um amigo pelo nome dele.</p><div class="rola" id="lista-amigos"></div></div></div>
+      </div></section>
+    <section id="p-noticias" class="folha"><h1>Notícias</h1><p class="fraco" id="data"></p><div class="rola" id="lista-toda"></div></section>
+    <section id="p-videos" class="folha"><header><div><h1>Vídeos</h1><p class="fraco">É no canal que eu mostro esses jogos sendo feitos.</p></div><button class="cheio" data-faz="video inscreve">Inscrever no canal</button></header><p class="fraco" id="v-aviso">Procurando os vídeos do canal...</p><div class="rola" id="lista-videos"></div></section>
+    <section id="p-controles" class="folha"><h1>Controles</h1><div class="tecla fraco"><span>Teclado e mouse</span><span>O que faz</span></div><div class="rola" id="lista-teclas"></div></section>
+    <button id="jogar"><svg viewBox="0 0 20 22"><path d="M2 2l16 9-16 9z"/></svg><span id="botao"></span></button>
+    <div id="estado"><i id="luz"></i><span id="status" role="status"></span><span class="fraco" id="versao"></span><button class="icone" data-faz="conferir" title="Procurar atualização" aria-label="Procurar atualização"><svg><use href="#i-gira"/></svg></button></div>
+  </main>
+  <aside id="conversa" hidden><header><button class="icone" data-faz="conversa fecha" title="Voltar" aria-label="Voltar"><svg><use href="#i-volta"/></svg></button><div><b id="c-nome"></b><small id="c-linha"></small></div><button class="icone" data-faz="amigo tirar" title="Tirar dos amigos" aria-label="Tirar dos amigos"><svg><use href="#i-lixo"/></svg></button></header>
+    <div class="rola" id="falas"></div><p class="erro" data-erro></p><div id="escreve"><input id="texto" data-enter="conversa manda" maxlength="500" placeholder="Escreve aqui" aria-label="Mensagem"><button class="icone" data-faz="conversa manda" title="Mandar" aria-label="Mandar"><svg><use href="#i-manda"/></svg></button></div></aside>
+  <div id="cortina" hidden><div id="janela" role="dialog" aria-modal="true"><button class="icone" id="x" data-faz="janela fecha" title="Fechar" aria-label="Fechar janelinha"><svg><use href="#i-x"/></svg></button>
+    <div data-janela="entrar criar"><h1 data-so="entrar">Entrar</h1><h1 data-so="criar">Criar conta</h1><p class="fraco">Vale pra todos os jogos do Lab 404.</p><label for="email">Email</label><input id="email" type="email" data-enter="conta" maxlength="120" autocomplete="off" spellcheck="false"><label for="senha">Senha</label><input id="senha" type="password" data-enter="conta" maxlength="72">
+      <p class="fraco menor" data-so="criar">8 letras ou mais. Usa uma senha que tu não usa em outro lugar, e guarda ela: ainda não dá pra recuperar.</p><p class="erro" data-erro></p><p class="aviso" data-aviso></p>
+      <button class="cheio" data-so="entrar" data-faz="conta entrar">Entrar</button><button class="cheio" data-so="criar" data-faz="conta criar">Criar conta</button><button class="texto" data-so="entrar" data-faz="janela abre criar">Ainda não tenho conta</button><button class="texto" data-so="criar" data-faz="janela abre entrar">Já tenho conta</button></div>
+    <div data-janela="nome"><h1>Escolhe teu nome</h1><p class="fraco">É por ele que teus amigos te acham. De 3 a 16 letras ou números, sem espaço nem acento.</p><input id="apelido" data-enter="conta nome" maxlength="16" aria-label="Nome" autocomplete="off" spellcheck="false"><p class="erro" data-erro></p><button class="cheio" data-faz="conta nome">Pronto</button></div>
+    <div data-janela="amigo"><h1>Adicionar amigo</h1><label for="amigo">O nome dele no launcher</label><input id="amigo" data-enter="amigo pedir" maxlength="16" autocomplete="off" spellcheck="false"><p class="erro" data-erro></p><p class="aviso" data-aviso></p><button class="cheio" data-faz="amigo pedir">Mandar pedido</button></div>
+    <div data-janela="conta"><h1 id="meu-nome"></h1><p class="fraco">Teus amigos te acham por esse nome.</p><p class="erro" data-erro></p><button class="linha" data-faz="conta sair">Sair da conta</button><button class="texto" data-faz="janela abre apagar">Apagar minha conta</button></div>
+    <div data-janela="apagar"><h1>Apagar a conta?</h1><p class="fraco">Some teu nome, teus amigos e todas as mensagens. Não tem volta. Os jogos e o que tu salvou neles ficam.</p><p class="erro" data-erro></p><button class="cheio" data-faz="janela fecha">Ficar com ela</button><button class="linha" data-faz="conta apagar">Apagar de vez</button></div>
+    <div data-janela="tirar"><h1 id="tirar-nome"></h1><p class="fraco">Vocês deixam de se ver no launcher e não conversam mais por aqui.</p><p class="erro" data-erro></p><button class="cheio" data-faz="janela fecha">Deixar como está</button><button class="linha" data-faz="amigo tira">Tirar dos amigos</button></div>
+  </div></div>
+  <div id="barra" hidden><i></i></div>
+</div><script src="conta.js"></script><script src="videos.js"></script><script src="tela.js"></script></body></html>

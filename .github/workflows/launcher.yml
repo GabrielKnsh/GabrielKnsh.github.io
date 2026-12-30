@@ -1,0 +1,22 @@
+# Compila e prova o Lab 404 de Mac num Mac do GitHub. O resultado volta no ramo mac-saida-<tipo de Mac>.
+name: launcher de Mac
+on: { push: { branches: [mac] } }
+permissions: { contents: write }
+concurrency: { group: mac, cancel-in-progress: true }
+jobs:
+  mac:
+    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-26, macos-15-intel] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - run: |
+          git clone -q --depth 1 -b mac "https://github.com/$GITHUB_REPOSITORY.git" c; mkdir s; cd c; sw_vers | tr '\n' ' '; swift --version 2>&1 | head -1
+          ( ./monta.sh "$RUNNER_TEMP/real" "$PWD/fonte/Chave.swift" 2>&1; cd "$RUNNER_TEMP/real" && tar czf "$GITHUB_WORKSPACE/s/app.tgz" "Lab 404.app" && ditto -c -k --keepParent "Lab 404.app" "$GITHUB_WORKSPACE/s/Lab404-Mac.zip" ) > ../s/monta.txt 2>&1 || true
+          cat ../s/monta.txt
+      - run: cd c && python3 prova/prova.py ../s/prova 2>&1 | tee ../s/prova.txt
+        if: always()
+      - if: always()
+        env: { T: "${{ github.token }}" }
+        run: |
+          cd s; echo "$GITHUB_SHA" > de.txt; rm -rf prova/t; git init -q -b saida; git add -A; git -c user.name=mac -c user.email=mac@users.noreply.github.com commit -q -m "saida $GITHUB_SHA"
+          git push -q -f "https://x-access-token:$T@github.com/$GITHUB_REPOSITORY.git" "saida:mac-saida-${{ matrix.os }}"
