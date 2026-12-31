@@ -1,0 +1,44 @@
+Mono path[0] = '/Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Unknown Display preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 1
+Apple GPU Family: 0
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 1
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.021 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Metal RecreateSurface[0x20bdd6600]: surface size 1920x1080
+UnloadTime: 7.378977 ms
+GRAFICO placa 'Apple Paravirtual device', 1024 MB: Media
+CARGA pesada: 3206 faces nos cantos, 1070 ms
+CARGA pesada: 528 faces nos cantos, 450 ms
+CARGA icones 6825 ms, em 15.2 s
+MUNDOS trazidos: 0
+CARGA pesada: 1497 faces nos cantos, 413 ms
+CAVERNA pronta em 14.5 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+CARGA pesada: 977 faces nos cantos, 584 ms
+CARGA pesada: 2169 faces nos cantos, 465 ms
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 12 moradores
+CARGA pesada: 2562 faces nos cantos, 991 ms
+CARGA pesada: 1121 faces nos cantos, 442 ms
+CARGA pesada: 814 faces nos cantos, 605 ms
