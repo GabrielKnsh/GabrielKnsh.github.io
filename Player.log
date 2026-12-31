@@ -1,0 +1,42 @@
+Mono path[0] = '/Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 2
+Apple GPU Family: 5
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.007 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Metal RecreateSurface[0x10b156240]: surface size 1024x768
+UnloadTime: 4.660125 ms
+GRAFICO placa 'Apple Paravirtual device', 4778 MB: Media
+CARGA pesada: 3206 faces nos cantos, 1053 ms
+CARGA icones 2157 ms, em 5.8 s
+MUNDOS trazidos: 0
+CAVERNA pronta em 5.1 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+CARGA pesada: 1497 faces nos cantos, 564 ms
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 12 moradores
+CARGA pesada: 2562 faces nos cantos, 1222 ms
+CARGA pesada: 2612 faces nos cantos, 1761 ms
+CARGA pesada: 2216 faces nos cantos, 566 ms
+CARGA pesada: 2484 faces nos cantos, 594 ms

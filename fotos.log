@@ -1,0 +1,54 @@
+Mono path[0] = '/Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/Library/Application Support/Lab404/jogos/jangada/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 2
+Apple GPU Family: 5
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.007 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 1.231917 ms
+CARGA pesada: 3206 faces nos cantos, 1276 ms
+CARGA pesada: 2562 faces nos cantos, 1194 ms
+CARGA pesada: 2612 faces nos cantos, 1659 ms
+CARGA pesada: 1768 faces nos cantos, 446 ms
+CARGA pesada: 2216 faces nos cantos, 645 ms
+CARGA pesada: 1502 faces nos cantos, 403 ms
+CARGA pesada: 2484 faces nos cantos, 637 ms
+CARGA icones 13310 ms, em 15.2 s
+CAVERNA pronta em 2.2 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+CARGA pesada: 1497 faces nos cantos, 607 ms
+FOTO principal pronta em 16.8s, pedacos 205
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 12 moradores
+FOTO ilhas 22 em 26.6s
+FOTO praia 31.7 ms (desenho 27.2), lotes 93
+FOTO floresta 38.7 ms (desenho 34.3), lotes 98
+Thread 0x16cc8b000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16bbd7000 may have been prematurely finalized
+Thread 0x16bc63000 may have been prematurely finalized
+CodeReloadManager destroyed
