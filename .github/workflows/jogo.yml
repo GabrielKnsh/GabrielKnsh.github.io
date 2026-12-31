@@ -1,0 +1,28 @@
+# Abre o Corewake de Mac num Mac do GitHub: assinatura do mundo (tem que ser igual à do Windows), servidor com 2 jogos e fotos. O resultado volta no ramo mac-jogo-saida-<tipo de Mac>.
+name: jogo no Mac
+on: { push: { branches: [mac-jogo] } }
+permissions: { contents: write }
+concurrency: { group: mac-jogo, cancel-in-progress: true }
+jobs:
+  jogo:
+    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-26, macos-15-intel] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - run: |
+          git clone -q --depth 1 -b mac-jogo "https://github.com/$GITHUB_REPOSITORY.git" c; mkdir s; cat c/jogo.tgz.* | tar xz -C c; A="$PWD/c/Corewake.app"; chmod +x "$A/Contents/MacOS/Corewake"; X="$A/Contents/MacOS/Corewake"; S="$PWD/s"
+          ( codesign --verify --strict --all-architectures -v "$A"; lipo -archs "$X"; du -sh "$A" ) > s/app.txt 2>&1
+          ( csrutil status; r=0; n=0; find "$A" -type f > /tmp/l; while read -r f; do file -b "$f" | grep -q Mach-O || continue; n=$((n+1)); codesign --verify --strict --all-architectures "$f" || { r=$((r+1)); echo "RUIM $f"; }; done < /tmp/l; echo "DENTRO $n arquivos, $r ruins"
+            cp "$A/Contents/PlugIns/lib_burst_generated.bundle" /tmp/x.bundle; printf '_' | dd of=/tmp/x.bundle bs=1 seek=1787000 conv=notrunc 2>/dev/null; codesign --verify --strict --all-architectures /tmp/x.bundle && echo "CONTROLE FALHOU: não pegou o estragado" || echo "CONTROLE ok: pega o estragado" ) >> s/app.txt 2>&1
+          t() { perl -e 'alarm shift; exec @ARGV' "$@"; }
+          for k in 2026 777; do t 420 "$X" -batchmode -anda "$S/w$k" -seed $k -despejo 1 -logFile "$S/mundo_$k.log" & P="$P $!"; done; for p in $P; do wait $p || true; done
+          D="$S/rede"; mkdir -p "$D/mundo1"; printf 'senha=certa\r\nseed=777\r\nlugares=8\r\n' > "$D/mundo1/servidor.txt"; "$X" -batchmode -nographics -servidor -dados "$D/mundo1" -porta 7801 -logFile "$D/servidor.log" & 
+          c() { t 280 "$X" -batchmode -online "$D" -trecho $1 -conectar 127.0.0.1:7801 -senha certa -nome $2 -chave prova-$2-0001 -logFile "$D/$1.log" || true; }; c a1 Ana & a=$!; c b1 Bia & b=$!; wait $a $b || true; touch "$D/mundo1/parar"
+          t 240 "$X" -batchmode -fotos "$S/fotos" -quais praia,floresta,mina,vela,mar -logFile "$S/fotos.log" || true
+          t 240 "$X" -batchmode -noite "$S/ombro" -trecho ombro -seed 2026 -logFile "$S/ombro.log" || true   # o robozinho transparente na frente do olho
+          for g in 0 1; do t 200 "$X" -batchmode -fotos "$S/fotos_g$g" -quais praia,floresta,mar -grafico $g -logFile "$S/fotos_g$g.log" || true; done   # Leve e Média: Mac abre em Média
+      - if: always()
+        env: { T: "${{ github.token }}" }
+        run: |
+          cd s; echo "$GITHUB_SHA" > de.txt; ls -R ~/Library/Logs/DiagnosticReports > quedas.txt 2>&1 || true; git init -q -b saida; git add -A; git -c user.name=mac -c user.email=mac@users.noreply.github.com commit -q -m "saida $GITHUB_SHA"
+          git push -q -f "https://x-access-token:$T@github.com/$GITHUB_REPOSITORY.git" "saida:mac-jogo-saida-${{ matrix.os }}"
