@@ -1,0 +1,18 @@
+# Baixa o Lab 404 do site de verdade num Mac limpo, instala e abre o jogo. Resultado nos ramos mac-site-saida-<tipo de Mac>.
+name: site no Mac
+on: { push: { branches: [mac-site] } }
+permissions: { contents: write }
+concurrency: { group: mac-site, cancel-in-progress: true }
+jobs:
+  site:
+    strategy: { fail-fast: false, matrix: { os: [macos-15, macos-26, macos-15-intel] } }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - run: |
+          git clone -q --depth 1 -b mac-site "https://github.com/$GITHUB_REPOSITORY.git" c; mkdir s; bash c/site.sh "$PWD/s" 2>&1 | tee s/prova.txt
+      - if: always()
+        env: { T: "${{ github.token }}" }
+        run: |
+          cd s; echo "$GITHUB_SHA" > de.txt; git init -q -b saida; git add -A; git -c user.name=mac -c user.email=mac@users.noreply.github.com commit -q -m "saida $GITHUB_SHA"
+          git push -q -f "https://x-access-token:$T@github.com/$GITHUB_REPOSITORY.git" "saida:mac-site-saida-${{ matrix.os }}"
