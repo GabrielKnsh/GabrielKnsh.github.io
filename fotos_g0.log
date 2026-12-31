@@ -1,0 +1,57 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 2
+Apple GPU Family: 5
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.018 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 1.718333 ms
+CARGA pesada: 3206 faces nos cantos, 1459 ms
+CARGA pesada: 2169 faces nos cantos, 555 ms
+CARGA pesada: 2562 faces nos cantos, 1438 ms
+CARGA pesada: 1096 faces nos cantos, 415 ms
+CARGA pesada: 1632 faces nos cantos, 415 ms
+CARGA pesada: 2612 faces nos cantos, 1837 ms
+CARGA pesada: 2216 faces nos cantos, 536 ms
+CARGA pesada: 1502 faces nos cantos, 580 ms
+CARGA pesada: 2484 faces nos cantos, 651 ms
+CARGA icones 16294 ms, em 18.5 s
+CAVERNA pronta em 2.1 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+CARGA pesada: 1497 faces nos cantos, 653 ms
+FOTO principal pronta em 19.7s, pedacos 205
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 12 moradores
+FOTO ilhas 22 em 25.5s
+FOTO praia 21.7 ms (desenho 16.8), lotes 59
+FOTO floresta 17.3 ms (desenho 13.4), lotes 91
+FOTO mar 20.7 ms (desenho 16.0), lotes 25
+Thread 0x16c8c7000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16b787000 may have been prematurely finalized
+Thread 0x16b6fb000 may have been prematurely finalized
+CodeReloadManager destroyed

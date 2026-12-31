@@ -1,0 +1,77 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 2
+Apple GPU Family: 5
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.011 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 0.530041 ms
+CARGA pesada: 3206 faces nos cantos, 1210 ms
+CARGA pesada: 2562 faces nos cantos, 1272 ms
+CARGA pesada: 2612 faces nos cantos, 1944 ms
+CARGA pesada: 1768 faces nos cantos, 503 ms
+CARGA pesada: 2216 faces nos cantos, 582 ms
+CARGA pesada: 1502 faces nos cantos, 417 ms
+CARGA pesada: 2484 faces nos cantos, 825 ms
+CARGA icones 14100 ms, em 16.0 s
+CARGA pesada: 1497 faces nos cantos, 559 ms
+CAVERNA pronta em 2.5 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+FOTO principal pronta em 16.9s, pedacos 205
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 12 moradores
+FOTO ilhas 22 em 33.3s
+FOTO assinatura seed 2026: B6B80C8034A51124 com 22 ilhas e 73774 pecas
+FOTO nomes Anel 0,1; Anel 0,-2; Anel -1,1; Anel 2,-2; Anel -2,-2; Anel -2,-3; Ilha principal; Mata -1,2; Mata 2,0; Pico 1,-2; Pico -1,-3; Pico -3,0; Pico -3,1; Praia 1,0; Praia 1,-1; Praia -1,-1; Praia 1,2; Praia 2,-1; Praia -2,1; Torres 1,-3; Torres -2,-1; Torres -3,-1; 
+TESTE ok no meio fica no meio 0.00 m
+FOTO tela ombro_0_meio.png, interface cobre 4 %
+TESTE ok direita: câmera pro lado direito 0.75 m
+FOTO tela ombro_1_direita.png, interface cobre 4 %
+TESTE ok esquerda é o espelho -0.75 m
+FOTO tela ombro_2_esquerda.png, interface cobre 4 %
+TESTE ok parede do lado 1: a câmera não atravessa 0.20 m
+TESTE ok sem a parede volta (1) 0.75 m
+TESTE ok parede do lado 2: a câmera não atravessa -0.20 m
+TESTE ok sem a parede volta (2) -0.75 m
+FOTO tela ombro_arco_1.png, interface cobre 5 %
+TESTE ok flecha vai onde o ponto está (lado 1) 200 -> 154
+FOTO tela ombro_arco_2.png, interface cobre 5 %
+TESTE ok flecha vai onde o ponto está (lado 2) 200 -> 154
+TESTE ok flecha vai onde o ponto está (lado 0) 200 -> 154
+TESTE ok visão de 70 graus 70.0
+FOTO tela visao_70.png, interface cobre 5 %
+TESTE ok visão de 100 graus 100.0
+FOTO tela visao_100.png, interface cobre 5 %
+TESTE ok visão de 120 graus 120.0
+FOTO tela visao_120.png, interface cobre 5 %
+TESTE ok fora do olho, volta pro ombro e pra visão normal 0.75 m, 58
+TESTE FIM 14 ok, 0 falhas
+Thread 0x16cdf7000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16bd43000 may have been prematurely finalized
+Thread 0x16bdcf000 may have been prematurely finalized
+CodeReloadManager destroyed

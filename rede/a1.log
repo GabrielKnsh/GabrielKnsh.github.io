@@ -1,0 +1,104 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 2
+Apple GPU Family: 5
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.012 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 2.618333 ms
+CARGA pesada: 3206 faces nos cantos, 3337 ms
+CARGA pesada: 2169 faces nos cantos, 2211 ms
+CARGA pesada: 2562 faces nos cantos, 2440 ms
+CARGA pesada: 1121 faces nos cantos, 659 ms
+CARGA pesada: 814 faces nos cantos, 607 ms
+CARGA pesada: 711 faces nos cantos, 454 ms
+CARGA pesada: 1096 faces nos cantos, 843 ms
+CARGA pesada: 1632 faces nos cantos, 870 ms
+CARGA pesada: 2612 faces nos cantos, 3154 ms
+CARGA pesada: 1768 faces nos cantos, 600 ms
+CARGA pesada: 2216 faces nos cantos, 663 ms
+CARGA pesada: 1502 faces nos cantos, 549 ms
+CARGA pesada: 2484 faces nos cantos, 797 ms
+CARGA icones 30367 ms, em 34.8 s
+CARGA pesada: 1497 faces nos cantos, 1200 ms
+CARGA pesada: 911 faces nos cantos, 687 ms
+FOTO principal pronta em 35.3s, pedacos 205
+CAVERNA pronta em 5.7 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+REDE seed 777
+REDE dentro como Ana (1), dia 1, 0 coisas, 0 peças de casa, 0 colhidos
+REDE jogando, pessoa nova, (40.00, 1.37, -297.00)
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 0 moradores
+FOTO ilhas 21 em 49.0s
+TESTE ok entrou no servidor Dentro 
+TESTE ok a outra pessoa apareceu Bia
+TESTE ok mundo na seed do servidor 777
+FOTO assinatura seed 777: 3C6D67980A1417F9 com 21 ilhas e 83735 pecas
+FOTO nomes Anel 1,0; Anel -2,0; Anel 2,-1; Anel 2,-2; Ilha principal; Mata 1,-3; Mata -1,-3; Pico 0,1; Pico 0,2; Pico -1,1; Pico 2,0; Pico -2,1; Pico -2,-2; Praia 0,-3; Praia 1,1; Praia 1,2; Praia 1,-2; Praia 2,1; Praia -3,-2; Torres -2,-1; Torres -3,1; 
+TESTE ok sem história e sem bilhetes 
+TESTE ok ondas no mesmo tempo diferença -0.004 s, ping 66 ms
+TESTE ok mesma hora do dia 6.43 e 6.421
+TESTE ok juntar 20 Madeira tem 27 em 3 peças
+TESTE ok derrubou árvore 
+TESTE ok mundo igual: árvore cortada colhidos 3 8B5F35D7 terra 0 11 cavado 0:0 coisas 0 pecas 0 11
+TESTE ok mundo igual: baú com 40 madeiras colhidos 3 8B5F35D7 terra 0 11 cavado 0:0 coisas 1 pecas 0 70F1489C
+TESTE ok abriu o baú 
+TESTE ok largou o baú 
+TESTE ok os dois tirando ao mesmo tempo: nada dobra nem some A 8, B 8, ficou 24
+TESTE ok mundo igual: baú depois da disputa colhidos 3 8B5F35D7 terra 0 11 cavado 0:0 coisas 1 pecas 0 492F06C6
+TESTE ok casa montada a quatro mãos piso 12/12, parede 10/10
+TESTE ok mundo igual: casa colhidos 3 8B5F35D7 terra 0 11 cavado 0:0 coisas 1 pecas 2 6C0D3B25
+TESTE ok dá pra aplainar online 
+TESTE ok rua e placa prontas 
+TESTE ok mundo igual: terreno e rua colhidos 23 A10CBE9E terra 25 AFB4DF9 cavado 0:0 coisas 1 pecas 4 F53C9309
+TESTE ok a caverna: ela vê o meu túnel e eu vejo o dela cavado 9:FAB5C43, ela viu 6
+TESTE ok mundo igual: caverna cavada colhidos 23 A10CBE9E terra 25 AFB4DF9 cavado 9:FAB5C43 coisas 1 pecas 4 F53C9309
+TESTE ok ela desfez e aqui voltou também 15 e 15
+TESTE ok mundo igual: terreno desfeito em parte colhidos 23 A10CBE9E terra 15 509CF0F cavado 9:FAB5C43 coisas 1 pecas 2 6C0D3B25
+TESTE ok canteiro e portão prontos 
+TESTE ok plantei no servidor 
+TESTE ok abri o portão no servidor 
+TESTE ok verde não colhe 
+TESTE ok mundo igual: horta e portão colhidos 23 A10CBE9E terra 15 509CF0F cavado 9:FAB5C43 coisas 1 pecas 4 36A21015
+TESTE ok a mochila de quem morreu está no chão Mochila de Bia
+TESTE ok e ela aparece caída 
+TESTE ok depois de pé de novo 
+TESTE ok mundo igual: trouxa colhidos 23 A10CBE9E terra 15 509CF0F cavado 9:FAB5C43 coisas 2 pecas 4 28467D71
+REDE caiu
+REDE dentro como Ana (1), dia 1, 2 coisas, 5 peças de casa, 23 colhidos
+TESTE ok o que eu pus na hora da queda continua 6 -> 6
+TESTE ok mundo igual: queda na hora de construir colhidos 23 A10CBE9E terra 15 509CF0F cavado 10:27812F14 coisas 2 pecas 5 28A0D859
+TESTE ok ficou de noite pra todo mundo 21.0
+TESTE ok sozinha na cama a noite não passa 21.1 
+TESTE ok com os dois deitados amanhece dia 2, 6.0 h
+TESTE FIM 37 ok, 0 falhas
+Thread 0x170eb7000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16fe03000 may have been prematurely finalized
+Thread 0x16fe8f000 may have been prematurely finalized
+CodeReloadManager destroyed

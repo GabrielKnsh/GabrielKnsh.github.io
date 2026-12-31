@@ -1,0 +1,9 @@
+/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app: valid on disk
+/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app: satisfies its Designated Requirement
+x86_64 arm64
+220M	/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app
+System Integrity Protection status: disabled.
+DENTRO 6 arquivos, 0 ruins
+/tmp/x.bundle: invalid signature (code or signature have been modified)
+In architecture: arm64
+CONTROLE ok: pega o estragado

@@ -1,0 +1,78 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+ preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 2
+Apple GPU Family: 5
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.012 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 2.109417 ms
+CARGA pesada: 3206 faces nos cantos, 3267 ms
+CARGA pesada: 2169 faces nos cantos, 1103 ms
+CARGA pesada: 2562 faces nos cantos, 1709 ms
+CARGA pesada: 872 faces nos cantos, 410 ms
+CARGA pesada: 1096 faces nos cantos, 451 ms
+CARGA pesada: 2612 faces nos cantos, 2663 ms
+CARGA pesada: 2216 faces nos cantos, 1758 ms
+CARGA pesada: 2256 faces nos cantos, 446 ms
+CARGA pesada: 700 faces nos cantos, 416 ms
+CARGA pesada: 1502 faces nos cantos, 452 ms
+CARGA pesada: 2484 faces nos cantos, 1085 ms
+CARGA icones 28771 ms, em 33.3 s
+CARGA pesada: 1497 faces nos cantos, 1808 ms
+CAVERNA pronta em 6.2 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+FOTO principal pronta em 35.3s, pedacos 205
+REDE seed 777
+REDE dentro como Bia (2), dia 1, 0 coisas, 0 peças de casa, 0 colhidos
+REDE jogando, pessoa nova, (41.70, 1.36, -297.00)
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 0 moradores
+FOTO ilhas 21 em 49.0s
+TESTE ok entrou no servidor Dentro 
+TESTE ok a outra pessoa apareceu Ana
+TESTE ok vejo ela onde ela está erro 0.00 m
+TESTE ok anda liso, sem pulo média 8.9 m/s, pico 9.6 m/s em 21 quadros, maior falta de notícia 68 ms
+TESTE ok o baú dela está aqui 40
+TESTE ok com ela mexendo, eu não abro Ana está usando
+TESTE ok vejo os fantasmas dela 2
+TESTE ok vejo o chão que ela aplainou 25 pontos, 5.35 e 5.35
+TESTE ok posso desfazer um pedaço 
+TESTE ok vejo o milho dela plantado e regado Milho 599
+TESTE ok vejo o portão dela aberto 
+TESTE ok plantar em cima do dela devolve a semente 1
+TESTE ok morreu 
+TESTE ok voltou, com a mochila vazia 
+TESTE ok é a minha mochila Tua mochila
+TESTE ok peguei de volta 7 pedra, 2 corda
+TESTE ok deitei 
+TESTE ok acordei no outro dia dia 2, 6.1 h
+TESTE FIM 18 ok, 0 falhas
+Thread 0x16e93b000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16d887000 may have been prematurely finalized
+Thread 0x16d913000 may have been prematurely finalized
+CodeReloadManager destroyed

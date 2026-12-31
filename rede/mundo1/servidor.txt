@@ -1,0 +1,3 @@
+senha=certa
+seed=777
+lugares=8
