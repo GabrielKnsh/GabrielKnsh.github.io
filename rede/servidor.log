@@ -1,0 +1,72 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+Forcing GfxDevice: Null
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.012 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 0.379375 ms
+SERVIDOR 02:49:12 no ar na porta 7801 (só este PC e o túnel), seed 777, 8 lugares, dia 1, 0 coisas, 0 peças de casa, 0 pessoas guardadas
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto0).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto1).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto2).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto3).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto4).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto5).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto6).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto7).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto8).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto9).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto10).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto11).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto12).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto13).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto14).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto15).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto16).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto17).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto18).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto19).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto20).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto21).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto22).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto23).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto24).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto25).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto26).
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (solto27).
+SERVIDOR 02:49:41 Ana entrou (1 dentro)
+SERVIDOR 02:49:53 Bia entrou (2 dentro)
+SERVIDOR 02:51:00 Ana saiu (1 dentro)
+SERVIDOR 02:51:03 Ana entrou (2 dentro)
+SERVIDOR 02:51:06 noite (prova)
+SERVIDOR 02:51:11 noite dormida, dia 2
+SERVIDOR 02:51:13 Ana saiu (1 dentro)
+SERVIDOR 02:51:14 Bia saiu (0 dentro)
+SERVIDOR 02:51:16 pediram pra parar
+SERVIDOR 02:51:16 guardado e desligado
+Thread 0x16e6ab000 may have been prematurely finalized
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16d5f7000 may have been prematurely finalized
+Thread 0x16d683000 may have been prematurely finalized
+CodeReloadManager destroyed
