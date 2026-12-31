@@ -1,0 +1,63 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Unknown Display preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 1
+Apple GPU Family: 0
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 1
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.037 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 1.386401 ms
+CARGA pesada: 3206 faces nos cantos, 1980 ms
+CARGA pesada: 528 faces nos cantos, 421 ms
+CARGA pesada: 2169 faces nos cantos, 824 ms
+CARGA pesada: 1121 faces nos cantos, 593 ms
+CARGA pesada: 2562 faces nos cantos, 2471 ms
+CARGA pesada: 1121 faces nos cantos, 564 ms
+CARGA pesada: 814 faces nos cantos, 549 ms
+CARGA pesada: 1096 faces nos cantos, 487 ms
+CARGA pesada: 1096 faces nos cantos, 476 ms
+CARGA pesada: 1632 faces nos cantos, 736 ms
+CARGA pesada: 2612 faces nos cantos, 3259 ms
+CARGA pesada: 1768 faces nos cantos, 1028 ms
+CARGA pesada: 2216 faces nos cantos, 1305 ms
+CARGA pesada: 2256 faces nos cantos, 462 ms
+CARGA pesada: 1232 faces nos cantos, 417 ms
+CARGA pesada: 1302 faces nos cantos, 662 ms
+CARGA pesada: 1502 faces nos cantos, 858 ms
+CARGA pesada: 1703 faces nos cantos, 590 ms
+CARGA pesada: 2484 faces nos cantos, 717 ms
+CARGA icones 41499 ms, em 52.0 s
+CARGA pesada: 1497 faces nos cantos, 1265 ms
+CARGA pesada: 911 faces nos cantos, 545 ms
+FOTO principal pronta em 57.8s, pedacos 205
+CAVERNA pronta em 17.4 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+FOTO ilhas 22 em 60.1s
+FOTO assinatura seed 2026: A2C9E4888609120B com 22 ilhas e 38659 pecas
+FOTO nomes Anel 0,1; Anel 0,-2; Anel -1,1; Anel 2,-2; Anel -2,-2; Anel -2,-3; Ilha principal; Mata -1,2; Mata 2,0; Pico 1,-2; Pico -1,-3; Pico -3,0; Pico -3,1; Praia 1,0; Praia 1,-1; Praia -1,-1; Praia 1,2; Praia 2,-1; Praia -2,1; Torres 1,-3; Torres -2,-1; Torres -3,-1; 
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed

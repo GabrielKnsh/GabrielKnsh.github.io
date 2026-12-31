@@ -1,0 +1,58 @@
+Mono path[0] = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/Managed'
+Mono config path = '/Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/MonoBleedingEdge/etc'
+CodeReloadManager initialized
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Unknown Display preferred device: Apple Paravirtual device (high power)
+Metal devices available: 1
+0: Apple Paravirtual device (high power)
+Using device Apple Paravirtual device (high power)
+Initialize engine version: 6000.6.3f1 (45d8eee7de74)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Users/runner/work/GabrielKnsh.github.io/GabrielKnsh.github.io/c/Corewake.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Initializing Metal device caps: Apple Paravirtual device
+Mac GPU Family: 1
+Apple GPU Family: 0
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 1
+Begin MonoManager ReloadAssembly
+- Finished resetting the current domain, in  0.017 seconds
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+UnloadTime: 0.929802 ms
+CARGA pesada: 3206 faces nos cantos, 1343 ms
+CARGA pesada: 2562 faces nos cantos, 1388 ms
+CARGA pesada: 2612 faces nos cantos, 1840 ms
+CARGA pesada: 2216 faces nos cantos, 494 ms
+CARGA pesada: 1502 faces nos cantos, 404 ms
+CARGA pesada: 2484 faces nos cantos, 690 ms
+CARGA icones 15889 ms, em 18.6 s
+CARGA pesada: 1497 faces nos cantos, 487 ms
+CAVERNA pronta em 2.4 s: 43 pedaços, 12844 triângulos, 302 bolsões, 0 buracos
+FOTO principal pronta em 18.6s, pedacos 205
+VILA pronta em (-97.00, 10.51, -201.00): 236 colisores, 75 plantas e pedras tiradas, 12 moradores
+FOTO ilhas 22 em 60.2s
+FOTO praia 119.7 ms (desenho 110.6), lotes 93
+FOTO mina 141.1 ms (desenho 132.5), lotes 106
+FOTO mina_fundo 132.5 ms (desenho 123.4), lotes 113
+FOTO mina_carvao 181.7 ms (desenho 162.9), lotes 116
+FOTO mina_cobre 135.5 ms (desenho 127.5), lotes 90
+FOTO mina_trilha 125.1 ms (desenho 115.8), lotes 110
+FOTO mina_aereo 150.7 ms (desenho 136.4), lotes 109
+FOTO vela 75.8 ms (desenho 70.2), lotes 68
+FOTO floresta 224.4 ms (desenho 209.5), lotes 98
+FOTO mar 109.9 ms (desenho 97.2), lotes 38
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+CodeReloadManager destroyed
